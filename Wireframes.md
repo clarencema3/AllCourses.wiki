@@ -1,3 +1,3 @@
 ## Sign Up/Log In
 
-(https://i.imgur.com/tMehlcP.png)
+![Signup/Login](https://i.imgur.com/tMehlcP.png)

@@ -48,7 +48,7 @@
     - I can view all courses and their ratings
 
 - As a logged in _or_ logged out user, I want to be able to view a specific course and its associated reviews and ratings.
-  - When I'm on the `/course/:id` page:
+  - When I'm on the `/courses/:id` page:
     - I can view the content of the course, as well as the associated reviews and ratings.
       - I can view any images (up to 5) uploaded for the course in a slideshow
       - I can view the description, location, and type of course
@@ -57,7 +57,7 @@
 ### Add a course
 
 - As a logged in user, I want to be able to add a new golf course to the website.
-  - When I'm on the `/course/new` page:
+  - When I'm on the `/courses/new` page:
     - There will be a form asking for the below:
       - Course name
       - Description

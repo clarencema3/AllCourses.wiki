@@ -24,11 +24,15 @@ AllCourses is a web application inspired by Alltrails.com. This application will
   - Logged in users will be able to add courses to their favorites list
   - Logged in users will be able to delete a course from their favorites list
 
-## 4. Search
+## 4. Completed - Read, Create, Delete from completed course list
+  - Logged in users will be able to add a course to their previously played list
+  - Logged in users will be able to remove a course from their previously played list
+
+## 5. Search
   - Users will be able to use key words to search for a course on the site
 
-## 5. Maps (mapbox)
+## 6. Maps (mapbox)
   - Users will be able to view a map with locations of the golf courses 
 
-## 6. AWS image upload
+## 7. AWS image upload
   - Logged in users will be able to upload image files when creating a post or review for a golf course

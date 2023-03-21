@@ -84,6 +84,7 @@
 - As a logged in user, I want to be able to delete a course that I added to the website.
   - When I'm on the `/courses/:courseId/delete` page:
     - I can click "Delete" to permanently delete a course I have posted.
+  - When a course is deleted, all associated reviews and photos to the course will also be deleted.
 
 ### Posting a review on Course
 

@@ -25,7 +25,8 @@ AllCourses is a web application inspired by Alltrails.com. This application will
   - Logged in users will be able to delete a course from their favorites list
 
 ## 4. Completed - Read, Create, Delete from completed course list
-  - Logged in users will be able to add a course to their previously played list
+  - Logged in users will be able to add a course to their completed course list
+    - Upon adding a course to this list, people will be able to add their scores and what they thought about the course
   - Logged in users will be able to remove a course from their previously played list
 
 ## 5. Search

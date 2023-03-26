@@ -29,7 +29,7 @@ AllCourses is a web application inspired by Alltrails.com. This application will
     - Upon adding a course to this list, people will be able to add their scores and what they thought about the course
   - Logged in users will be able to remove a course from their previously played list
 
-## 5. Maps (mapbox)
+## 5. Google Maps API
   - Users will be able to view a map with locations of the golf courses
 
 ## Bonus

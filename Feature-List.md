@@ -35,7 +35,8 @@ AllCourses is a web application inspired by Alltrails.com. This application will
 
 ## Future Feature Implementations
 
-### 6. Update functionality on a user's completed course list for them to be able to edit their feedback.
+### 6. Update for completed course list
+  - Users who have added courses to their completed list will be able to edit the feedback on the course
 
 ### 7. AWS image upload
   - Logged in users will be able to upload image files when creating a post or review for a golf course

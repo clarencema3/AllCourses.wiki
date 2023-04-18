@@ -35,7 +35,7 @@ AllCourses is a web application inspired by Alltrails.com. This application will
   - Users will be able to view a map with locations of the golf courses
   
 
-### 6. AWS image upload
+## 6. AWS image upload
   - Logged in users will be able to upload image files when creating/editing a post for a golf course
 
 ## Future Feature Implementations

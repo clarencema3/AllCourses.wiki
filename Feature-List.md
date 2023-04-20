@@ -38,10 +38,20 @@ AllCourses is a web application inspired by Alltrails.com. This application will
 ## 6. AWS image upload
   - Logged in users will be able to upload image files when creating/editing a post for a golf course
 
-## Future Feature Implementations
-
-
-### 7. Search
+## 7. Search
   - Users will be able to use key words to search for a course on the site
+
+# Future Feature Implementations
+
+## 8. User profile page
+  - Users will be able to access a profile page where they can upload a bio and change their profile pictures
+  - Users will also be able to edit and delete information from their own profile page
+
+## 9. Websockets
+  - Community page for users to visit profiles of other users
+  - Chatting with other users
+
+
+
    
 
